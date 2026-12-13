@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: rfk-md-pair
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
